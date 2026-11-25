@@ -1,0 +1,14 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "type": "object",
+  "required": ["id", "owner", "product_id", "quantity", "total_eur", "status"],
+  "additionalProperties": false,
+  "properties": {
+    "id": {"type": "string", "format": "uuid"},
+    "owner": {"type": "string"},
+    "product_id": {"type": "integer"},
+    "quantity": {"type": "integer", "minimum": 1, "maximum": 10},
+    "total_eur": {"type": "number", "minimum": 0},
+    "status": {"enum": ["created"]}
+  }
+}

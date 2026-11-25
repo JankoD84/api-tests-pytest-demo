@@ -1,0 +1,18 @@
+# API and tests in separate containers, talking over the compose network.
+# Run: docker compose up --build --abort-on-container-exit --exit-code-from tests
+services:
+  api:
+    build: .
+    healthcheck:
+      test: ["CMD", "python", "-c", "import urllib.request; urllib.request.urlopen('http://127.0.0.1:8000/health', timeout=2)"]
+      interval: 2s
+      timeout: 3s
+      retries: 15
+  tests:
+    build: .
+    depends_on:
+      api:
+        condition: service_healthy
+    environment:
+      BASE_URL: http://api:8000
+    command: ["pytest", "-q", "--junitxml=/tmp/junit.xml"]

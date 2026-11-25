@@ -1,0 +1,12 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "type": "object",
+  "required": ["id", "name", "price_eur", "in_stock"],
+  "additionalProperties": false,
+  "properties": {
+    "id": {"type": "integer", "minimum": 1},
+    "name": {"type": "string", "minLength": 1},
+    "price_eur": {"type": "number", "exclusiveMinimum": 0},
+    "in_stock": {"type": "boolean"}
+  }
+}
