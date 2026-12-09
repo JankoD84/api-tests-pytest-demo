@@ -1,6 +1,8 @@
 # api-tests-pytest-demo
 
-A compact, production-style API test suite in **Python + pytest**, written against a small demo API that behaves like real ones: auth, validation, ownership rules, idempotency and a slow endpoint.
+[![Sponsor on GitHub](https://img.shields.io/badge/Sponsor%20on%20GitHub-ea4aaa?style=flat-square&logo=githubsponsors&logoColor=white)](https://github.com/sponsors/JankoD84)
+
+A compact, production-style API test suite in **Python + pytest**, demonstrating real-world QA automation practice against a small demo API that behaves like real ones: auth, validation, ownership rules, idempotency and a slow endpoint.
 
 ```text
 $ pytest -q
@@ -64,3 +66,22 @@ Built by **Ján Ďuriš**, QA Automation Engineer (Playwright, Python, CI/CD). P
 Need an API test suite like this for your service, or one you can trust in CI? Find me on [Upwork](https://www.upwork.com/freelancers/~0198692795e824559b) or [LinkedIn](https://www.linkedin.com/in/jduris).
 
 MIT License.
+
+## Support this project
+
+If this project saves you time or helps improve your engineering workflows, consider supporting its continued development.
+
+Your sponsorship helps fund:
+
+- Open-source project maintenance and improvements.
+- Documentation, testing, and reliability.
+- Development infrastructure and equipment.
+- New features and independent technical research.
+
+Both monthly and one-time sponsorships are available.
+
+[Become a GitHub Sponsor](https://github.com/sponsors/JankoD84) · [Learn more about my sponsorship campaign](https://janduris.vercel.app/sponsors)
+
+Financial sponsorship is entirely optional. Bug reports, feedback, contributions, and sharing the project are also valuable ways to support this work.
+
+Thank you for supporting independent open-source development.
